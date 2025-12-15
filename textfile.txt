@@ -1,0 +1,39 @@
+#include <stdio.h>
+
+int main() {
+    int secim;
+    double mebleg, netice;
+
+    printf("=== Valyuta Konvertoru ===\n");
+    printf("1. AZN -> USD\n");
+    printf("2. USD -> AZN\n");
+    printf("3. AZN -> EUR\n");
+    printf("4. EUR -> AZN\n");
+    printf("Seciminizi daxil edin: ");
+    scanf("%d", &secim);
+
+    printf("Meblegi daxil edin: ");
+    scanf("%lf", &mebleg);
+
+    if (secim == 1) {
+        netice = mebleg / 1.70;
+        printf("Netice: %.2lf USD\n", netice);
+    }
+    else if (secim == 2) {
+        netice = mebleg * 1.70;
+        printf("Netice: %.2lf AZN\n", netice);
+    }
+    else if (secim == 3) {
+        netice = mebleg / 1.85;
+        printf("Netice: %.2lf EUR\n", netice);
+    }
+    else if (secim == 4) {
+        netice = mebleg * 1.85;
+        printf("Netice: %.2lf AZN\n", netice);
+    }
+    else {
+        printf("Yanlis secim etdiniz!\n");
+    }
+
+    return 0;
+}
